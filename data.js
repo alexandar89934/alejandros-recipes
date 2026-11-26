@@ -585,6 +585,53 @@ const RECIPES = [
     ]
   },
   {
+    id: "cokoladni-mafini",
+    title: "Čokoladni mafini",
+    tags: ["dezert", "mafini", "čokolada", "slatko", "brzo i jednostavno"],
+    image: "images/cokoladni-mafini.jpg",
+    description: "Jednostavni, mekani i sočni čokoladni mafini sa komadićima čokolade. Priprema je veoma brza jer se suvi i mokri sastojci posebno pomešaju, a zatim sjedine u smesu spremnu za pečenje. Idealni su uz kafu, mleko ili kao brz slatki zalogaj.",
+    ingredients: [
+      "300 g glatkog brašna",
+      "150 g šećera",
+      "1 kesica praška za pecivo",
+      "2 kašike kakaa",
+      "100 g čokolade za kuvanje, iseckane na kockice",
+      "300 ml mleka",
+      "150 ml ulja",
+      "1 jaje"
+    ],
+    steps: [
+      {
+        text: "Rernu zagrejte na 200°C. Pripremite kalup za mafine i u njega postavite papirne korpice ili ga lagano podmažite.",
+        image: ""
+      },
+      {
+        text: "U većoj posudi pomešajte sve suve sastojke: brašno, šećer, prašak za pecivo i kakao. Dodajte čokoladu iseckanu na manje kockice i promešajte.",
+        image: ""
+      },
+      {
+        text: "U drugoj posudi umutite mokre sastojke: mleko, ulje i jaje, dok se lepo ne sjedine.",
+        image: ""
+      },
+      {
+        text: "Sipajte mokre sastojke u posudu sa suvim sastojcima. Lagano mešajte varjačom ili špatulom samo dok se sve ne sjedini. Nemojte previše mešati, jer mafini mogu postati zbijeni.",
+        image: ""
+      },
+      {
+        text: "Dobijenu smesu rasporedite u kalup za mafine, puneći svaku korpicu do približno 2/3 visine.",
+        image: ""
+      },
+      {
+        text: "Pecite u prethodno zagrejanoj rerni na 200°C oko 15 minuta. Proverite čačkalicom da li su mafini pečeni; treba da izađe bez sirovog testa, mada može imati tragove otopljene čokolade.",
+        image: ""
+      },
+      {
+        text: "Izvadite mafine iz rerne i ostavite ih nekoliko minuta u kalupu, a zatim ih prebacite na rešetku da se prohlade.",
+        image: ""
+      }
+    ]
+  },
+  {
     id: "cokoladni-tart",
     title: "Čokoladni tart",
     tags: ["dezert", "slatko", "čokolada"],
@@ -914,6 +961,87 @@ const RECIPES = [
       { text: "Pomešajte mleko i kondenzovano mleko, pa ravnomerno prelijte pandispan. Ostavite kolač da odstoji kako bi pandispan dobro upio mlečni preliv.", image: "" },
       { text: "Preko natopljenog pandispana pažljivo rasporedite karamel krem i ravnomerno ga zagladite.", image: "" },
       { text: "Kolač dobro ohladite u frižideru pre služenja. Najbolje je da odstoji nekoliko sati kako bi se ukusi sjedinili, a pandispan potpuno upio preliv.", image: "" }
+    ]
+  },
+  {
+    id: "socni-cokoladni-kolac-sa-dva-preljeva",
+    title: "Sočni čokoladni kolač sa dva preliva",
+    tags: ["dezert", "čokolada", "čokoladni kolač", "sočno", "domaći kolači"],
+    image: "images/socni-cokoladni-kolac.jpg",
+    description: "Izuzetno sočan i bogat čokoladni kolač sa mekanim kakaovim biskvitom i dva različita čokoladna preliva. Prvi preliv se upija u vrući biskvit i daje mu sočnost, dok drugi, gušći i intenzivniji čokoladni sloj zaokružuje ceo kolač. Najukusniji je dok je još blago topao.",
+    ingredients: [
+      "BISKVIT:",
+      "4 jaja",
+      "200 g šećera",
+      "1 kesica vanilin šećera",
+      "200 ml mleka",
+      "100 ml ulja",
+      "3 kašike kakaa",
+      "220 g glatkog brašna",
+      "1 kesica praška za pecivo",
+      "PRVI ČOKOLADNI PRELIV:",
+      "200 ml slatke pavlake za šlag",
+      "300 ml mleka",
+      "100 ml ulja",
+      "80 g šećera",
+      "2 kašike kakaa",
+      "100 g čokolade za kuvanje",
+      "DRUGI ČOKOLADNI PRELIV:",
+      "400 ml mleka",
+      "30 g šećera",
+      "2 kašike kakaa",
+      "1,5 kašika glatkog brašna",
+      "100 g čokolade za kuvanje"
+    ],
+    steps: [
+      {
+        text: "Rernu zagrejte na 180°C. Pripremite pleh ili kalup odgovarajuće veličine i premažite ga uljem ili puterom.",
+        image: ""
+      },
+      {
+        text: "U većoj posudi umutite jaja, šećer i vanilin šećer dok se sastojci lepo ne sjedine. Dodajte mleko i ulje, pa kratko promešajte.",
+        image: ""
+      },
+      {
+        text: "Dodajte kakao, brašno i prašak za pecivo. Sve lagano umutite dok ne dobijete glatku, ujednačenu smesu bez grudvica.",
+        image: ""
+      },
+      {
+        text: "Smesu izlijte u pripremljeni kalup, ravnomerno je rasporedite i pecite na 180°C oko 20 minuta. Proverite čačkalicom da li je biskvit pečen.",
+        image: ""
+      },
+      {
+        text: "Dok se biskvit peče, pripremite prvi čokoladni preliv. U šerpu sipajte slatku pavlaku, mleko i ulje, pa dodajte šećer i kakao. Zagrevajte na laganoj vatri uz mešanje dok se sastojci ne sjedine i šećer ne rastopi.",
+        image: ""
+      },
+      {
+        text: "Dodajte 100 g izlomljene čokolade za kuvanje i mešajte žicom dok se potpuno ne otopi i ne dobijete gladak, tečan čokoladni preliv. Nemojte dozvoliti da smesa jako provri.",
+        image: ""
+      },
+      {
+        text: "Kada je biskvit pečen, izvadite ga iz rerne i dok je još vruć isecite na kocke. Viljuškom ili čačkalicom izbockajte površinu što više, kako bi preliv mogao dobro da prodre u unutrašnjost kolača.",
+        image: ""
+      },
+      {
+        text: "Preko vrućeg biskvita ravnomerno prelijte ceo prvi, takođe vruć čokoladni preliv. Ostavite kolač sa strane da malo prohladi i upije preliv.",
+        image: ""
+      },
+      {
+        text: "U međuvremenu pripremite drugi čokoladni preliv. U šerpi pomešajte mleko, šećer, kakao i brašno. Zagrevajte na laganoj vatri uz neprestano mešanje žicom kako se ne bi stvorile grudvice.",
+        image: ""
+      },
+      {
+        text: "Pred kraj kuvanja dodajte izlomljenu čokoladu za kuvanje i mešajte dok se potpuno ne otopi. Nastavite da kuvate dok se preliv blago ne zgusne, a zatim sklonite sa vatre.",
+        image: ""
+      },
+      {
+        text: "Ostavite drugi preliv da se prohladi minut ili dva, pa ga ravnomerno sipajte preko kolača.",
+        image: ""
+      },
+      {
+        text: "Kolač možete poslužiti dok je još topao, kada je posebno mekan i sočan. Po želji ga ostavite da se potpuno ohladi kako bi se prelivi dodatno steg­li.",
+        image: ""
+      }
     ]
   },
   {
