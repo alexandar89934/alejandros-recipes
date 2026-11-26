@@ -824,6 +824,72 @@ const RECIPES = [
     ]
   },
   {
+    id: "portokalopita",
+    title: "Portokalopita – grčka pita sa pomorandžom",
+    tags: ["dezert", "kolač", "baklava", "narandža", "sirup", "tradicionalni slatkiši"],
+    image: "images/portokalopita.jpg",
+    description: "Sočan i mirisan kolač od tankih kora za baklavu, grčkog jogurta i narandže. Kore se seku na tanke trakice, prosušuju i mešaju sa bogatom smesom od jaja, jogurta i masnoće, a nakon pečenja se preliva aromatičnim sirupom od sveže ceđenog soka narandže, cimeta i kore pomorandže. Po želji se može završiti čokoladnom glazurom.",
+    ingredients: [
+      "450–500 g kora za baklavu",
+      "4–5 jaja, u zavisnosti od veličine",
+      "200 g kristal šećera",
+      "250 g ulja, putera ili margarina (po izboru)",
+      "200 g grčkog jogurta",
+      "1 kesica praška za pecivo",
+      "1/2 kašičice sode bikarbone",
+      "1–2 kesice vanilin šećera ili malo ekstrakta vanile",
+      "malo soli"
+    ],
+    syrupIngredients: [
+      "300 ml sveže ceđenog soka od pomorandže",
+      "150 ml vode",
+      "400 g kristal šećera",
+      "kora od 2 pomorandže",
+      "2 štapića cimeta",
+      "malo konjaka, po želji"
+    ],
+    optionalTopping: [
+      "125 g čokolade za kuvanje ili kuverture",
+      "4 kašike mleka",
+      "50 g putera"
+    ],
+    steps: [
+      {
+        text: "Najpre pripremite sirup. U šerpu sipajte sok od pomorandže, vodu i šećer. Dodajte koru od dve pomorandže i štapiće cimeta. Kada provri, smanjite temperaturu i kuvajte lagano oko 10 minuta. Po želji dodajte malo konjaka. Sklonite sa vatre i ostavite da se potpuno ohladi.",
+        image: ""
+      },
+      {
+        text: "Dok su kore još urolane, oštrim nožem ih isecite na trakice širine oko 2–3 cm. Trakice razdvojite prstima i rasporedite ih po velikom plehu ili radnoj površini. Ostavite ih nekoliko sati da se prosuše. Ovaj korak je veoma važan jer prosušene kore daju kolaču bolju teksturu. Ako želite da ubrzate postupak, možete ih kratko prosušiti u rerni na niskoj temperaturi, vodeći računa da ne porumene i ne izgore.",
+        image: ""
+      },
+      {
+        text: "U većoj posudi kratko umutite jaja sa šećerom i vanilin šećerom. Dodajte grčki jogurt, prašak za pecivo, so i omekšali puter ili drugu odabranu masnoću. Sodu bikarbonu razmutite u jednoj kašici soka od pomorandže, pa je dodajte u smesu. Sve dobro promešajte dok ne dobijete ujednačenu smesu.",
+        image: ""
+      },
+      {
+        text: "Postepeno dodajte prosušene trakice kora u pripremljenu smesu. Najlakše je da ih umešavate pomoću dve viljuške, lagano podižući i razdvajajući trakice kako bi se ravnomerno obložile smesom.",
+        image: ""
+      },
+      {
+        text: "Tepsiju dimenzija približno 33 × 23 cm premažite puterom, margarinom ili masnoćom koju ste koristili u kolaču. Prebacite smesu u tepsiju i lagano je rasporedite viljuškama. Nemojte je sabijati; dovoljno je da bude ravnomerno raspoređena po celoj tepsiji. Blage neravnine na površini su poželjne.",
+        image: ""
+      },
+      {
+        text: "Rernu prethodno zagrejte na 190°C. Pecite kolač oko 35 minuta, odnosno dok ne dobije lepu zlatno-smeđu boju i ne bude pečen u sredini.",
+        image: ""
+      },
+      {
+        text: "Čim izvadite kolač iz rerne, dok je još vreo, ravnomerno ga prelijte potpuno ohlađenim sirupom. Ostavite ga nekoliko sati da upije sirup i potpuno se ohladi pre sečenja.",
+        image: ""
+      },
+      {
+        text: "Po želji pripremite čokoladnu glazuru: na tihoj vatri ili na pari otopite čokoladu sa mlekom i puterom, mešajući dok ne dobijete glatku smesu. Prelijte preko ohlađenog kolača i ostavite da se glazura stegne.",
+        image: ""
+      }
+    ],
+    serving: "Isecite na kocke i poslužite samostalno, uz kuglu sladoleda ili malo slatka od kore pomorandže. Kolač je posebno osvežavajući kada se dobro ohladi."
+  },
+  {
     id: "tres-leches-sa-karamelom",
     title: "Tres Leches sa karamelom",
     tags: ["dezert", "slatko", "kremasto"],
