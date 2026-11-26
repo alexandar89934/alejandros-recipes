@@ -826,29 +826,28 @@ const RECIPES = [
   {
     id: "portokalopita",
     title: "Portokalopita – grčka pita sa pomorandžom",
-    tags: ["dezert", "kolač", "baklava", "narandža", "sirup", "tradicionalni slatkiši"],
+    tags: ["dezert", "grčka kuhinja", "pomorandža", "pita", "sirup"],
     image: "images/portokalopita.jpg",
-    description: "Sočan i mirisan kolač od tankih kora za baklavu, grčkog jogurta i narandže. Kore se seku na tanke trakice, prosušuju i mešaju sa bogatom smesom od jaja, jogurta i masnoće, a nakon pečenja se preliva aromatičnim sirupom od sveže ceđenog soka narandže, cimeta i kore pomorandže. Po želji se može završiti čokoladnom glazurom.",
+    description: "Sočna i mirisna grčka pita od tankih kora, grčkog jogurta i pomorandže. Prosušene trakice kora mešaju se sa bogatom smesom od jaja, jogurta i putera, a nakon pečenja preliva se aromatičnim sirupom od sveže ceđenog soka pomorandže i cimeta. Po želji se može završiti čokoladnom glazurom.",
     ingredients: [
+      "ZA PITU:",
       "450–500 g kora za baklavu",
       "4–5 jaja, u zavisnosti od veličine",
       "200 g kristal šećera",
-      "250 g ulja, putera ili margarina (po izboru)",
+      "250 g ulja, putera ili margarina, po izboru",
       "200 g grčkog jogurta",
       "1 kesica praška za pecivo",
       "1/2 kašičice sode bikarbone",
-      "1–2 kesice vanilin šećera ili malo ekstrakta vanile",
-      "malo soli"
-    ],
-    syrupIngredients: [
+      "1–2 kesice vanilin šećera",
+      "malo soli",
+      "ZA SIRUP:",
       "300 ml sveže ceđenog soka od pomorandže",
       "150 ml vode",
       "400 g kristal šećera",
       "kora od 2 pomorandže",
       "2 štapića cimeta",
-      "malo konjaka, po želji"
-    ],
-    optionalTopping: [
+      "malo konjaka, po želji",
+      "ZA ČOKOLADNU GLAZURU (OPCIONO):",
       "125 g čokolade za kuvanje ili kuverture",
       "4 kašike mleka",
       "50 g putera"
