@@ -709,16 +709,19 @@ const RECIPES = [
     image: "images/cizkejk-sa-sumskim-vocem.jpg",
     description: "Kremasti čizkejk sa hrskavom koricom od Plazme, laganim filom od Ella sira i slatke pavlake i osvežavajućim prelivom od šumskog voća. Najbolji je dobro ohlađen, nakon nekoliko sati u frižideru ili preko noći.",
     ingredients: [
+      "ZA KORU:",
       "mlevena Plazma 300g",
       "maslac 125g",
       "Slatka pavlaka 100ml",
       "šećer u prahu 2 kašike",
 
+      "BELI FIL:",
       "Ella sir 500g",
       "slatka pavlaka 250ml",
       "šećer u prahu 150g",
       "želatin 1 kesica",
 
+      "VOĆNI PRELIV:",
       "mix šumskog voća 400g",
       "voda 100ml",
       "kristal šećer 4 kašike",
@@ -869,6 +872,90 @@ const RECIPES = [
       { text: "Preko drugog sloja piškota rasporedite ostatak krema i poravnajte površinu.", image: "" },
       { text: "Tiramisu obilno pospite kakao prahom i stavite u frižider da se dobro ohladi i stegne pre služenja.", image: "" },
       { text: "Ako pravite duplu meru, krem pripremajte i mutite odvojeno za svaku meru. Veća količina odjednom može rezultirati mekšim kremom koji se neće dovoljno čvrsto umutiti.", image: "" }
+    ]
+  },
+  {
+    id: "japanski-vetar-torta",
+    title: "Japanski vetar torta",
+    tags: ["dezert", "torta", "kremasta torta", "lešnik", "belanca"],
+    image: "images/japanski-vetar-torta.jpg",
+    description: "Bogata i vazdušasta torta sa dve kore od belanaca, hrskavim spoljašnjim slojem i nežnom sredinom. Između kora nalaze se dva sloja vanila fila – jedan obogaćen mlevenim lešnicima, a drugi klasičan, žuti krem. Završava se obilnim slojem umućene slatke pavlake. Spoj lagane beze kore i bogatog fila čini je pravim svečanim desertom.",
+    ingredients: [
+      "ZA KORE:",
+      "12 belanaca, sobne temperature",
+      "400 g kristal šećera",
+      "1 kašika sirćeta",
+      "ZA FIL:",
+      "12 žumanaca ,(6 ako se kupuju gotove bele kore)",
+      "12 kašika šećera",
+      "1 l mleka",
+      "3 kesice pudinga od vanile",
+      "300 g mlevenih lešnika",
+      "250 g putera",
+      "ZA UKRAŠAVANJE:",
+      "250 ml slatke pavlake za šlag"
+    ],
+    steps: [
+      {
+        text: "Belanca odvojite od žumanaca i ostavite ih nekoliko sati na sobnoj temperaturi. Važno je da ne budu hladna kako bi se lepo umutila. Rernu zagrejte na 250°C.",
+        image: ""
+      },
+      {
+        text: "Belanca umutite mikserom u čvrst sneg. Postepeno dodajte šećer, sve vreme muteći, dok ne dobijete veoma čvrstu, sjajnu smesu u kojoj se šećer što bolje rastopio. Pred kraj dodajte sirće i još kratko mutite.",
+        image: ""
+      },
+      {
+        text: "Veliki pleh od rerne premažite puterom, obložite papirom za pečenje, pa i papir lagano premažite puterom. Rasporedite umućena belanca po plehu i poravnajte površinu.",
+        image: ""
+      },
+      {
+        text: "Stavite pleh u zagrejanu rernu i odmah smanjite temperaturu na 150°C. Sušite koru oko sat vremena, zatim smanjite temperaturu na 100°C i sušite još 30 minuta.",
+        image: ""
+      },
+      {
+        text: "Isključite rernu, blago otvorite vrata i ostavite koru unutra dok se rerna potpuno ne ohladi. Možete je ostaviti i preko noći. Kada se ohladi, pažljivo je izvadite i presecite na dva jednaka dela kako biste dobili dve kore.",
+        image: ""
+      },
+      {
+        text: "Za fil odvojite oko 200 ml mleka, a preostalih 800 ml sipajte u šerpu. Dodajte šećer i zagrevajte do ključanja, uz povremeno mešanje.",
+        image: ""
+      },
+      {
+        text: "Žumanca umutite sa preostalih 200 ml mleka i pudingom od vanile, dok ne dobijete glatku smesu bez grudvica.",
+        image: ""
+      },
+      {
+        text: "Kada mleko provri, sklonite šerpu sa vatre i postepeno dodajte smesu sa žumancima i pudingom, neprestano mešajući žicom. Vratite na laganu vatru i kuvajte uz stalno mešanje dok se fil ne zgusne.",
+        image: ""
+      },
+      {
+        text: "Skuvani fil prekrijte providnom folijom tako da folija dodiruje njegovu površinu, kako se ne bi stvorila korica. Ostavite da se potpuno ohladi.",
+        image: ""
+      },
+      {
+        text: "Puter sobne temperature penasto umutite mikserom. Postepeno dodajte ohlađeni fil i mutite dok ne dobijete gladak i ujednačen krem.",
+        image: ""
+      },
+      {
+        text: "Dobijeni fil podelite na dva jednaka dela. U jedan deo umešajte mlevene lešnike, a drugi ostavite žut, bez dodataka.",
+        image: ""
+      },
+      {
+        text: "Na tacnu za tortu postavite prvu koru. Preko nje ravnomerno rasporedite fil sa lešnicima, a zatim preko njega žuti fil.",
+        image: ""
+      },
+      {
+        text: "Preko fila pažljivo postavite drugu koru, pa ponovite postupak: prvo fil sa lešnicima, a zatim žuti fil.",
+        image: ""
+      },
+      {
+        text: "Slatku pavlaku umutite u čvrst šlag i premažite njome gornju površinu torte. Po želji možete ukrasiti i stranice.",
+        image: ""
+      },
+      {
+        text: "Tortu ostavite u frižideru nekoliko sati, najbolje preko noći, kako bi se kore i fil lepo povezali i torta se stegla. Secite je pažljivo oštrim nožem i poslužite dobro rashlađenu.",
+        image: ""
+      }
     ]
   },
   {
