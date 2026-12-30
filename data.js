@@ -959,6 +959,107 @@ const RECIPES = [
     ]
   },
   {
+    id: "kotorska-krempita",
+    title: "Kotorska krempita",
+    tags: ["dezert", "kolač", "tradicionalni recept", "lisnato testo", "vanila krem", "Boka Kotorska"],
+    image: "images/kotorska-krempita.jpg",
+    description: "Tradicionalna kotorska krempita sa tri tanke, hrskave kore od domaćeg lisnatog testa pripremljenog sa svinjskom mašću i bogatim žutim kremom od mleka, jaja i brašna. Za razliku od klasične krempite, fil ne sadrži puding ni šlag, već svoju vazdušastu strukturu dobija od umućenih belanaca. Posuta šećerom u prahu, predstavlja pravi klasik bokeljske poslastičarske tradicije.",
+    ingredients: [
+      "ZA LISNATO TESTO (3 KORE):",
+      "500 g mekog brašna, tip 400",
+      "350–400 g bele, čiste svinjske masti, dobro ohlađene",
+      "200–250 ml ledene vode",
+      "1/2 ravne kašičice soli",
+      "Malo brašna za posipanje radne površine",
+      "ZA TRADICIONALNI ŽUTI FIL:",
+      "1 l punomasnog mleka",
+      "4 krupna jaja",
+      "250–300 g kristal šećera",
+      "150–170 g mekog brašna, prosejanog",
+      "3 kesice vanilin šećera",
+      "ZA POSIPANJE:",
+      "Šećer u prahu"
+    ],
+    steps: [
+      {
+        text: "Pripremite masni blok. Hladnu svinjsku mast sjedinite rukama sa 100 g brašna, tek toliko da dobijete kompaktnu masu. Oblikujte pravougaonik približnih dimenzija 15 × 20 cm, umotajte ga u providnu foliju i ostavite u frižideru oko 30 minuta da se ponovo stegne.",
+        image: ""
+      },
+      {
+        text: "Od preostalih 400 g brašna, soli i ledene vode umesite glatko, srednje tvrdo testo. Vodu dodajte postepeno, jer potrebna količina zavisi od brašna. Oblikujte loptu, pokrijte je folijom ili činijom i ostavite da odmori oko 20 minuta na sobnoj temperaturi.",
+        image: ""
+      },
+      {
+        text: "Testo razvucite na pobrašnjenoj površini u pravougaonik dovoljno veliki da u njega možete da umotate blok masti. Stavite blok na sredinu, pa levu i desnu stranu testa preklopite preko njega, kao pismo. Spojite i pritisnite ivice da mast ne bi izlazila.",
+        image: ""
+      },
+      {
+        text: "Pažljivo razvucite testo oklagijom u duži pravougaonik, vodeći računa da mast ne probije testo. Preklopite ga na trećine: donju trećinu prema sredini, a zatim gornju preko nje. Umotajte u foliju i ostavite u frižideru 20–30 minuta.",
+        image: ""
+      },
+      {
+        text: "Izvadite testo, okrenite ga za 90 stepeni u odnosu na prethodno razvlačenje i ponovite postupak: razvucite u pravougaonik i preklopite na trećine. Ponovo ohladite 20–30 minuta.",
+        image: ""
+      },
+      {
+        text: "Ponavljajte razvlačenje, preklapanje i hlađenje ukupno 4–6 puta. Nakon poslednjeg preklapanja testo dobro umotajte i ostavite u frižideru najmanje 2 sata, a najbolje preko noći.",
+        image: ""
+      },
+      {
+        text: "Ohlađeno testo podelite na tri jednaka dela. Svaki deo razvucite veoma tanko, na debljinu oko 2–3 mm, malo šire od dimenzija pleha jer će se tokom pečenja skupiti.",
+        image: ""
+      },
+      {
+        text: "Svaku koru prebacite na obrnut pleh obložen papirom za pečenje. Gusto je izbockajte viljuškom po celoj površini kako se ne bi previše naduvala tokom pečenja.",
+        image: ""
+      },
+      {
+        text: "Kore pecite pojedinačno u prethodno dobro zagrejanoj rerni na 200–220°C oko 12–15 minuta, dok ne dobiju lepu zlatno-rumenu boju. Ostavite ih da se ohlade.",
+        image: ""
+      },
+      {
+        text: "Za fil odvojite žumanca od belanaca. Od ukupne količine mleka izdvojite oko 200 ml, a preostalih 800 ml sipajte u šerpu sa debljim dnom i zagrevajte do ključanja.",
+        image: ""
+      },
+      {
+        text: "Žumanca umutite sa kristal šećerom. Dodajte prosejano brašno i odvojenih 200 ml hladnog mleka, pa sve dobro sjedinite žicom dok ne dobijete potpuno glatku smesu bez grudvica.",
+        image: ""
+      },
+      {
+        text: "Kada mleko provri, smanjite temperaturu i polako ulivajte smesu sa žumancima, neprestano mešajući žicom. Kuvajte na tihoj vatri oko 5–7 minuta, uz stalno mešanje po dnu i ivicama šerpe, dok se krem ne zgusne i brašno termički ne obradi.",
+        image: ""
+      },
+      {
+        text: "Dok se krem kuva, belanca umutite u čvrst sneg. Pred kraj mućenja dodajte vanilin šećer i kratko nastavite da mutite.",
+        image: ""
+      },
+      {
+        text: "Sklonite skuvani žuti krem sa ringle. U još vruć krem postepeno, iz dva do tri puta, dodajte sneg od belanaca. Lagano mešajte žicom ili špatulom dok se sve ne sjedini u vazdušastu, ujednačenu masu.",
+        image: ""
+      },
+      {
+        text: "Vratite šerpu na tihu vatru i uz lagano mešanje zagrevajte još 1–2 minuta, tek toliko da fil ponovo dostigne ključanje. Nemojte ga dugo kuvati kako bi zadržao vazdušastu strukturu.",
+        image: ""
+      },
+      {
+        text: "Na tacnu ili u pleh odgovarajućih dimenzija postavite prvu koru. Preko nje dok je još topao rasporedite polovinu fila. Stavite drugu koru, pa rasporedite preostali fil.",
+        image: ""
+      },
+      {
+        text: "Treću koru možete unapred iseći na kocke i zatim složiti preko fila. Tako ćete kasnije lakše seći krempitu, bez pritiskanja i istiskivanja krema.",
+        image: ""
+      },
+      {
+        text: "Ostavite krempitu da se potpuno ohladi na sobnoj temperaturi, a zatim je prebacite u frižider na najmanje 6 sati, najbolje preko noći, kako bi se fil lepo stegao.",
+        image: ""
+      },
+      {
+        text: "Neposredno pre služenja obilno pospite šećerom u prahu. Secite po unapred zasečenim komadima i poslužite dobro rashlađenu.",
+        image: ""
+      }
+    ]
+  },
+  {
     id: "portokalopita",
     title: "Portokalopita – grčka pita sa pomorandžom",
     tags: ["dezert", "grčka kuhinja", "pomorandža", "pita", "sirup"],
